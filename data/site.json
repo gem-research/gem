@@ -1,0 +1,78 @@
+{
+  "people": [
+    {
+      "name": "Efracio Mamani Flores",
+      "role": "Group coordinator",
+      "detail": "Faculty of Sciences · UNJBG",
+      "link": "https://efracio-research.github.io/efracio-academic/"
+    },
+    {
+      "name": "Jesús A. Chacaltana García",
+      "role": "Researcher",
+      "detail": "GEM research team",
+      "link": ""
+    },
+    {
+      "name": "Henry E. Nina Mendoza",
+      "role": "Researcher",
+      "detail": "GEM research team",
+      "link": ""
+    },
+    {
+      "name": "Eduardo Rodríguez Delgado",
+      "role": "Researcher",
+      "detail": "GEM research team",
+      "link": ""
+    },
+    {
+      "name": "Jorge Armando Choque Chacolla",
+      "role": "Researcher",
+      "detail": "GEM research team",
+      "link": ""
+    },
+    {
+      "name": "José Ordoñez Miranda",
+      "role": "Collaborator",
+      "detail": "Research collaborator",
+      "link": ""
+    },
+    {
+      "name": "Mauricio Jeomar Piotrowski",
+      "role": "Collaborator",
+      "detail": "Research collaborator",
+      "link": ""
+    },
+    {
+      "name": "Julio Ricardo Sambrano",
+      "role": "Collaborator",
+      "detail": "Research collaborator",
+      "link": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Theoretical modelling of structural, electronic and ionic transport properties of LiNbO₃ electrolytes for solid-state batteries",
+      "period": "2025–2027",
+      "status": "Ongoing",
+      "lead": "Efracio Mamani Flores",
+      "summary": "First-principles investigation of materials for energy storage."
+    },
+    {
+      "title": "Development of new thermoelectric materials for energy conversion: a theoretical and experimental approach",
+      "period": "2023–2025",
+      "status": "Completed",
+      "lead": "Efracio Mamani Flores",
+      "summary": "Theory and experiment to understand and improve thermoelectric materials."
+    }
+  ],
+  "events": [
+    {
+      "title": "Practical Workshop on Density Functional Theory (DFT)",
+      "start": "2026-11-02",
+      "end": "2026-11-06",
+      "place": "Virtual",
+      "summary": "Hands-on training on VASP and Quantum ESPRESSO, including computational studies of MXene Nb₂TaC₂O₂ and lithium diffusion.",
+      "link": "https://mini-simposio.github.io/dft/#curso"
+    }
+  ]
+}
