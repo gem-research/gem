@@ -1,0 +1,60 @@
+media:
+  input: assets
+  output: /gem/assets
+
+content:
+  - name: site
+    label: Contenido de GEM
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: people
+        label: Personas
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: name, label: Nombre, type: string, required: true }
+          - { name: role, label: "Rol (Researcher, Collaborator, Student)", type: string }
+          - { name: detail, label: Detalle, type: string }
+          - { name: link, label: "Enlace (https://...)", type: string }
+      - name: projects
+        label: Proyectos
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: title, label: Título, type: string, required: true }
+          - { name: period, label: Periodo, type: string }
+          - { name: status, label: "Estado (Ongoing / Completed)", type: string }
+          - { name: lead, label: Investigador principal, type: string }
+          - { name: summary, label: Resumen, type: text }
+      - name: events
+        label: Eventos
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: title, label: Título, type: string, required: true }
+          - { name: start, label: Fecha de inicio, type: date }
+          - { name: end, label: Fecha de fin, type: date }
+          - { name: place, label: Lugar, type: string }
+          - { name: summary, label: Resumen, type: text }
+          - { name: link, label: "Enlace (https://...)", type: string }
+          - { name: time, label: "Horario (ej. 17:00-18:30, hora de Perú)", type: string }
+          - { name: speakers, label: Ponentes, type: text }
+          - { name: organizers, label: Organizadores, type: string }
+          - { name: registration, label: "Enlace de inscripción", type: string }
+          - { name: photo, label: Foto o afiche, type: image }
+          - name: links
+            label: Otros enlaces
+            type: object
+            list: true
+            fields:
+              - { name: label, label: "Nombre del enlace (ej. Program, Video)", type: string }
+              - { name: url, label: "Dirección (https://...)", type: string }
+          - name: files
+            label: Archivos descargables
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Nombre del archivo, type: string }
+              - { name: file, label: Archivo, type: file }
